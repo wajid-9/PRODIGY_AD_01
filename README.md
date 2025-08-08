@@ -1,4 +1,4 @@
-# PRODIGY_AD_01 (Calculator App)
+## Calculator App
 
 **Project:** Simple & Modular Calculator App built in Android Studio.
 
