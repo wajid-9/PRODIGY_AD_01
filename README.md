@@ -41,4 +41,4 @@ Screen Shot
 ### Setup Instructions
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/PRODIGY_AD_01.git
+   git clone https://github.com/wajid-9/PRODIGY_AD_01.git
